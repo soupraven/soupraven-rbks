@@ -23,7 +23,7 @@ Claude Code (plugin, includes the skill):
 
 Claude Code (server only): `claude mcp add --transport http soupraven https://mcp.soupraven.com/mcp`
 
-Grok Build: listing coming soon.
+Grok Build: `grok plugin install soupraven-rbks` (from the xAI plugin marketplace).
 
 Cursor and other MCP clients: add `https://mcp.soupraven.com/mcp` to your `mcp.json`.
 
@@ -35,8 +35,18 @@ Cursor and other MCP clients: add `https://mcp.soupraven.com/mcp` to your `mcp.j
 | `search_guides` | Search every tested guide: installs, stacks, fixes |
 | `get_guide` | One guide in full by name |
 
-## Limits
+## Limits and keys
 
-Free while we grow: 30 calls a day without a key. More at [soupraven.com/rbks](https://soupraven.com/rbks).
+- No key: 30 calls a day.
+- Free key: 1,000 lookups a month. Get one at [soupraven.com/portal](https://soupraven.com/portal/).
+- Pro: $5 a month for 5,000 lookups a month per key.
+
+To use a key, send it as `Authorization: Bearer YOUR_KEY` on the MCP connection.
+
+## Network and data
+
+- The plugin runs no local code and has no hooks. It adds one remote MCP server and one skill.
+- The only endpoint is `https://mcp.soupraven.com/mcp`.
+- What gets sent: the tool arguments (a software name, an OS, or search text) and, if you set one, your API key. Nothing is read from your machine.
 
 SoupRaven is run by MinakiLabs LLC.
