@@ -1,0 +1,11 @@
+{
+  "name": "soupraven",
+  "owner": { "name": "MinakiLabs LLC", "url": "https://soupraven.com" },
+  "plugins": [
+    {
+      "name": "soupraven-rbks",
+      "source": "./",
+      "description": "Tested install runbooks for Linux software, checked before your agent installs anything."
+    }
+  ]
+}
